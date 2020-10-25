@@ -1,5 +1,5 @@
 # Макет интерфейса:
-![image-27](https://user-images.githubusercontent.com/31551241/97087654-6c49c980-164d-11eb-94c7-ecc619e7f7f6.png)
+![image](https://user-images.githubusercontent.com/31551241/97112812-8f897d00-1710-11eb-9dfa-a463a6cc312b.png)
 # Сценарий использования:
 
 ### Сценарий использования – «Поиск статьи по автору\названию статьи\категориям»
