@@ -47,7 +47,7 @@
 
 > 24*N
 
-### Запросы
+## Запросы
 Поиск автора по регулярному выражению reg_name:
 
 ```MATCH (a:Author) WHERE a.name =~ reg_name RETURN a```
