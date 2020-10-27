@@ -45,10 +45,18 @@
 
 ### Запросы
 Поиск автора по регулярному выражению reg_name:
+
 ```MATCH (a:Author) WHERE a.name =~ reg_name RETURN a```
+
 Поиск статьи по регулярному выражению reg_title:
+
 ```MATCH (a:Article) WHERE a.title =~ reg_title RETURN a```
+
 Поиск статьи по категории category:
+
 ```MATCH (a:Article) WHERE a.category =~ category RETURN a```
+
 Поиск соавторов автора, их соавторов и т.д.:
+
 ```MATCH (a:Author)-[:WROTE*1..]-(b:Author) WHERE a.name =~ author_name RETURN b```
+
