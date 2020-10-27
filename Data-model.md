@@ -62,7 +62,7 @@
 
 # Реляционная модель
 ## Схема данных:
-
+![](https://lh5.googleusercontent.com/SxcXjHPlzapwLacLCd2iSe5jaDztWDCjVkVyzh2PArhkoa7s7gCx3S3uFl2j-Yjmuu9r8lWRUThjXggJFSD1IrStBfu0V6ZlWjOeENu6abX6Q4bs7Ywb-lpFyEmVun-4gIw3NqaH)
 ## Описание таблиц и типов данных
 Таблица author_wrote. Поля:
 - name – фамилия и инициалы автора, строковый тип VARCHAR. Максимальное количество символов — 50. Средняя длина – n символов.
@@ -101,29 +101,37 @@
 ## Запросы
 Поиск автора по регулярному выражению reg_name:
 
-```SELECT * FROM author_wrote
-WHERE  name LIKE reg_name```
+```
+SELECT * FROM author_wrote
+WHERE  name LIKE reg_name
+```
 
 Поиск статьи по регулярному выражению reg_title:
 
-```SELECT * FROM article
-WHERE  title LIKE reg_title```
+```
+SELECT * FROM article
+WHERE  title LIKE reg_title
+```
 
 Поиск статьи по категории category:
 
-```SELECT * FROM article
-WHERE  category LIKE category name```
+```
+SELECT * FROM article
+WHERE  category LIKE category name
+```
 
 Поиск соавторов автора представлен ниже. Для поиска соавторов соавторов нужного автора необходимо выполнить 2 таких запроса. Т.е. для поиска соавторов n-вложенности нужно сделать n-запросов:
 
-```SELECT author_wrote.name FROM (SELECT * FROM author_wrote WHERE name = choosen_name) as A
+```
+SELECT author_wrote.name FROM (SELECT * FROM author_wrote WHERE name = choosen_name) as A
 INNER JOIN author_wrote
-ON A.title = author_wrote.title```
+ON A.title = author_wrote.title
+```
 
 ## Сравнение SQL и NOSQL моделей
 Можно заметить, что модели хранения SQL и NOSQL схожи. Только в модели SQL необходимо дублирование заголовка статьи. Для выполнения запроса «поиск соавторов соавторов и т.д.» в случае SQL требуется выполнять n запросов только для одного соавтора. Тогда, если будет расти число соавторов, то количество запросов тоже будет неограниченно расти.
 
-##Пример хранения данных
+## Пример хранения данных
 
 ![](https://lh3.googleusercontent.com/lILYa_wgfmmTe7b-dmcOfVVDqN4dd7Val-KCMGkQTetTDLwMphUmwYC1ppSWg4nMytWTrrHA9QqwVbEuH1T5j36sHlXcSoIGILN6ITL2yZHeVx0cQVoivC79IdMy3gI6he1iYMii)
 
