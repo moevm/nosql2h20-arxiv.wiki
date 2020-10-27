@@ -138,10 +138,10 @@ INNER JOIN author_wrote
 ON A.title = author_wrote.title
 ```
 
-## Сравнение SQL и NOSQL моделей
+# Сравнение SQL и NOSQL моделей
 Можно заметить, что модели хранения SQL и NOSQL схожи. Только в модели SQL необходимо дублирование заголовка статьи. Для выполнения запроса «поиск соавторов соавторов и т.д.» в случае SQL требуется выполнять n запросов только для одного соавтора. Тогда, если будет расти число соавторов, то количество запросов тоже будет неограниченно расти.
 
-## Пример хранения данных
+# Пример хранения данных
 
 ![](https://lh3.googleusercontent.com/lILYa_wgfmmTe7b-dmcOfVVDqN4dd7Val-KCMGkQTetTDLwMphUmwYC1ppSWg4nMytWTrrHA9QqwVbEuH1T5j36sHlXcSoIGILN6ITL2yZHeVx0cQVoivC79IdMy3gI6he1iYMii)
 
